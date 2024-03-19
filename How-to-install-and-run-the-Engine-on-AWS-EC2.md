@@ -1,5 +1,3 @@
-# How to install and run the Engine on AWS EC2
-
 ## Step 1: Launch an EC2 instance
 
 1.1. Open the Amazon EC2 console at https://console.aws.amazon.com/ec2/.
