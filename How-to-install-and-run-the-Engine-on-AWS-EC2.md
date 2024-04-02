@@ -58,29 +58,23 @@ git clone https://github.com/Code-Elevate/Engine
 cd Engine
 ```
 
-3.3. Install dependencies for the Engine CLI.
+3.3. Start the Engine API using Docker Compose.
+
+```bash
+docker-compose up -d engine
+```
+
+3.4. Install dependencies for the Engine CLI.
 
 ```bash
 cd cli
 npm install
 ```
 
-3.4. Install the required programming languages and tools.
+3.5. Install the required programming languages and tools.
 
 ```bash
 ./index.js ppman install dart gcc go java node perl php python rscript ruby rust sqlite3 swift typescript
-```
-
-3.5. Change the directory to the Engine directory.
-
-```bash
-cd ..
-```
-
-3.6. Start the Engine API using Docker Compose.
-
-```bash
-docker-compose up -d engine
 ```
 
 ## Step 4: Access the Engine
